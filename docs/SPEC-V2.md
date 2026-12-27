@@ -1,11 +1,10 @@
 ---
-status: proposed
+status: approved
 ---
 
 # Contrato público do product-lifecycle-kit v2
 
-Proposta para a issue #5. A implementação depende de aceite humano explícito
-das sete decisões abaixo. Abrir ou integrar esta proposta não concede aceite.
+Contrato da issue #5. As sete decisões foram aprovadas antes da implementação.
 
 ## 1. Layout instalado
 
@@ -62,6 +61,8 @@ Uma execução local não demonstra compatibilidade nos demais sistemas.
 
 ## Registro de aceite
 
-Aguardando revisão humana. Registrar a identidade de quem aprovou, data,
-revisão examinada e referência à decisão antes de iniciar a implementação.
+Jonathan Camargo (jonathancamargo1), em 27/12/2026, sobre a revisão
+d92c9e01104da62470c39e5ae0017ae8fe8981f4 do PR #11, na sessão Codex
+01a2b916-4262-71d3-ac8f-4d93db342284 da issue #5, declarou
+"Aprovo a especificação d92c9e0 para implementação e testes".
 Pilotos, release e alterações de proteção de branch exigem decisões próprias.
