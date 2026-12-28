@@ -496,3 +496,11 @@ numa sessao, o que e mais mecanismo do que o caso precisa. Interpretacao
 conservadora: um caminho so, porque dois caminhos para o mesmo ato seria pior
 que um mecanismo folgado. Vale simplificar para tier 1?
 
+
+## Contrato v2 em proposta (issue #5)
+
+A [SPEC-V2](docs/SPEC-V2.md) consolida as respostas propostas para layout e
+entrada dos agentes (§§ 1 e 2, Q7, Q8 e Q20), estado (§ 3, Q12 e Q26),
+painel (§ 4, Q15 e Q18), garantias comuns (§ 5, Q19 e Q23), migração
+(§ 6, Q25) e compatibilidade (§ 7, Q24). O histórico acima continua válido.
+O aceite humano da proposta ainda está pendente.
